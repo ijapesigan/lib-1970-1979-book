@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "lib-1970-1979-book",
     "section": "",
-    "text": "Arnold, L. (1974). Stochastic differential equations: Theory and\napplications. Wiley.\n\n\nBaltes, P. B., & Nesselroade, J. R. (1979). History and rationale of\nlongitudinal research. In J. R. Nesselroade & P. B. Baltes (Eds.),\nLongitudinal research in the study of behavior and development.\nAcademic Press.\n\n\nRogosa, D. R. (1979). Causal models in longitudinal research:\nRationale, formulation, and interpretation. In J. R.\nNesselroade & P. B. Baltes (Eds.), Longitudinal methodology in\nthe study of behavior and development. Academic Press.",
+    "text": "Arnold, L. (1974). Stochastic differential equations: Theory and\napplications. Wiley.\n\n\nBaltes, P. B., & Nesselroade, J. R. (1979). History and rationale of\nlongitudinal research. In J. R. Nesselroade & P. B. Baltes (Eds.),\nLongitudinal research in the study of behavior and development.\nAcademic Press.\n\n\nHanushek, E. A., & Jackson, J. E. (1977). Statistical methods\nfor social scientists. Academic Press. https://doi.org/10.1016/c2009-0-22083-6\n\n\nMardia, K. V., Kent, J. T., & Bibby, J. M. (1979). Multivariate\nanalysis. Academic Press.\n\n\nRogosa, D. R. (1979). Causal models in longitudinal research:\nRationale, formulation, and interpretation. In J. R.\nNesselroade & P. B. Baltes (Eds.), Longitudinal methodology in\nthe study of behavior and development. Academic Press.\n\n\nSchmidt, P. (1976). Econometrics. Marcel Dekker.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>References</span>"
     ]
@@ -14,7 +14,7 @@
     "href": ".setup/quarto/tags/tags.html",
     "title": "Library Tags",
     "section": "",
-    "text": "key\nannotation\nkeywords\n\n\n\n\nArnold-1974\nNA\nstochastic differential equations\n\n\nBaltes-Nesselroade-1979\nNA\nNA\n\n\nRogosa-1979\nNA\nNA",
+    "text": "key\nannotation\nkeywords\n\n\n\n\nArnold-1974\nNA\nstochastic differential equations\n\n\nBaltes-Nesselroade-1979\nNA\nNA\n\n\nHanushek-Jackson-1977\nregression, standardized-regression\nNA\n\n\nMardia-Kent-Bibby-1979\nmultivariate, multivariate-book\nNA\n\n\nRogosa-1979\nNA\nNA\n\n\nSchmidt-1976\neconometrics, econometrics-book\nNA",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Library Tags</span>"
     ]
